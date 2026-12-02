@@ -77,7 +77,7 @@
   },
   "dependencies": {
     "ai": "7.0.187",
-    "oxc-parser": "0.160.0"
+    "oxc-parser": "0.161.0"
   },
   "devDependencies": {
     "@better-translation/locale-editor": "workspace:*",
