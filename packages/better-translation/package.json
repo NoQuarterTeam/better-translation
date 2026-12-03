@@ -76,7 +76,7 @@
     "test:types": "vp pack && tsc -p tsconfig.test.json"
   },
   "dependencies": {
-    "ai": "7.0.187",
+    "ai": "7.0.188",
     "oxc-parser": "0.161.0"
   },
   "devDependencies": {
