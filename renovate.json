@@ -2,10 +2,7 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
   "baseBranches": ["develop"],
-  "automerge": true,
-  "major": {
-    "automerge": false
-  },
+  "automerge": false,
   "timezone": "Europe/Amsterdam",
   "schedule": ["before 6am on monday"],
   "minimumReleaseAge": "3 days",

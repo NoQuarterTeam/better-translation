@@ -22,9 +22,8 @@ permissions:
 
 jobs:
   compiler:
-    # The benchmark installs and runs two copies of the repo, so dependency pull requests skip it; it still runs on main
-    # once they merge.
-    if: ${{ !startsWith(github.head_ref, 'renovate/') }}
+    # Dependency pull requests from Renovate don't run CI; their weekly batch is merged by hand and tested on main.
+    if: ${{ github.actor != 'renovate[bot]' && !startsWith(github.head_ref, 'renovate/') }}
     runs-on: ubuntu-24.04
 
     steps:

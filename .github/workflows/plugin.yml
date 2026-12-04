@@ -26,6 +26,8 @@ permissions:
 
 jobs:
   test:
+    # Dependency pull requests from Renovate don't run CI; their weekly batch is merged by hand and tested on main.
+    if: ${{ github.actor != 'renovate[bot]' && !startsWith(github.head_ref, 'renovate/') }}
     runs-on: ubuntu-24.04
 
     steps:
