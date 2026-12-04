@@ -22,6 +22,9 @@ permissions:
 
 jobs:
   compiler:
+    # The benchmark installs and runs two copies of the repo, so dependency pull requests skip it; it still runs on main
+    # once they merge.
+    if: ${{ !startsWith(github.head_ref, 'renovate/') }}
     runs-on: ubuntu-24.04
 
     steps:

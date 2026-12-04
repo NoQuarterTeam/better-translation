@@ -5,5 +5,17 @@
   "automerge": true,
   "major": {
     "automerge": false
-  }
+  },
+  "timezone": "Europe/Amsterdam",
+  "schedule": ["before 6am on monday"],
+  "minimumReleaseAge": "3 days",
+  "packageRules": [
+    {
+      "description": "Group stable minor and patch updates into one weekly pull request, so CI runs once a week instead of per package",
+      "matchUpdateTypes": ["minor", "patch"],
+      "matchCurrentVersion": ">=1.0.0",
+      "groupName": "all non-major dependencies",
+      "groupSlug": "all-minor-patch"
+    }
+  ]
 }
