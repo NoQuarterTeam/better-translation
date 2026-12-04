@@ -11,7 +11,7 @@
     "@tanstack/react-router": "catalog:",
     "@tanstack/react-start": "catalog:",
     "@vercel/functions": "catalog:",
-    "fumadocs-core": "16.19.9",
+    "fumadocs-core": "16.19.10",
     "fumadocs-mdx": "15.6.5",
     "fumadocs-ui": "16.19.9",
     "lucide-react": "catalog:",
