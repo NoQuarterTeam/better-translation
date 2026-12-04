@@ -13,7 +13,7 @@
     "@vercel/functions": "catalog:",
     "fumadocs-core": "16.19.9",
     "fumadocs-mdx": "15.6.5",
-    "fumadocs-ui": "16.19.9",
+    "fumadocs-ui": "16.19.10",
     "lucide-react": "catalog:",
     "nitro": "catalog:",
     "react": "catalog:",
